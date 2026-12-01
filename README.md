@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>Hi 👋, I'm Ayyub Humeid</h1>
-<h2>🚀 Product Engineer - from the idea to devops</h2>
+<h2>🚀 Product Engineer - From the Idea to Devops</h2>
 <h3>🚀 Full Stack Web Developer</h3>
 
 <p>
